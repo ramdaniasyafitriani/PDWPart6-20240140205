@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Mobile Legends Arena</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- LOADING -->
+    <div id="loadingScreen">
+        <h1>MOBILE LEGENDS</h1>
+        <p>Loading Land of Dawn...</p>
+    </div>
+
+    <!-- MAIN -->
+    <div id="mainContent">
+
+        <header>
+            <h1>MOBILE LEGENDS</h1>
+            <p>Land of Dawn</p>
+        </header>
+
+        <!-- HERO -->
+        <section>
+            <h2>Hero Showcase</h2>
+            <div class="container">
+                <img src="hero1.jpg" alt="Hero ML">
+                <img src="hero2.jpg" alt="Hero ML">
+            </div>
+        </section>
+
+        <!-- AUDIO -->
+        <section>
+            <h2>Background Music</h2>
+            <audio controls autoplay loop>
+                <source src="music.mp3" type="audio/mp3">
+                Browser tidak mendukung audio
+            </audio>
+        </section>
+
+        <!-- VIDEO -->
+        <section>
+            <h2>Gameplay</h2>
+            <video controls poster="hero1.jpg">
+                <source src="gameplay.mp4" type="video/mp4">
+                Browser tidak mendukung video
+            </video>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

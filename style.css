@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    font-family: 'Cinzel', serif;
+    background: radial-gradient(circle at top, #0a1a2f, #000000);
+    color: #d4af37;
+    text-align: center;
+}
+
+/* LOADING */
+#loadingScreen {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: #000814;
+    color: #d4af37;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    letter-spacing: 2px;
+    transition: opacity 0.5s;
+}
+
+/* MAIN */
+#mainContent {
+    display: none;
+}
+
+/* HEADER */
+header {
+    padding: 25px;
+    background: linear-gradient(to right, rgba(0,0,0,0.8), rgba(0,0,0,0.4));
+    border-bottom: 1px solid rgba(212,175,55,0.3);
+}
+
+h1 {
+    margin: 0;
+    font-size: 36px;
+    text-shadow: 0 0 10px rgba(212,175,55,0.5);
+}
+
+/* SECTION */
+section {
+    margin: 40px 0;
+}
+
+/* Judul section */
+h2 {
+    margin-bottom: 10px;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+/* Garis bawah ala ML */
+h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 2px;
+    background: #d4af37;
+    margin: 8px auto;
+}
+
+/* HERO */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+img {
+    width: 200px;
+    border-radius: 10px;
+    border: 1px solid rgba(212,175,55,0.4);
+    box-shadow: 0 0 10px rgba(212,175,55,0.2);
+    transition: 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* VIDEO */
+video {
+    width: 500px;
+    border-radius: 10px;
+    border: 1px solid rgba(212,175,55,0.4);
+    margin-top: 10px;
+}
+
+/* AUDIO */
+audio {
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 40px;
+    padding: 15px;
+    background: #000814;
+    border-top: 1px solid rgba(212,175,55,0.3);
+}
